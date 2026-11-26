@@ -43,6 +43,9 @@ gh skill install abramovmarketing88-byte/heygen-video --agent cursor --scope use
 gh skill install abramovmarketing88-byte/heygen-translate --agent cursor --scope user
 gh skill install abramovmarketing88-byte/skills-orchestrator --agent cursor --scope user
 gh skill install abramovmarketing88-byte/linear-orchestrator --agent cursor --scope user
+# Sivi AI (дизайн-ассеты: посты, баннеры, ads) — fork upstream sivi/skills
+# установка пачки: npx skills add abramovmarketing88-byte/sivi-skills
+# или: git clone …/sivi-skills и скопировать setup-sivi, generate-design, write-copy, handle-media, enhance-media → ~/.cursor/skills/
 # опционально монорепо-пачка (дублирует часть скиллов выше)
 gh skill install abramovmarketing88-byte/cursor-skills --agent cursor --scope user --all
 ```
@@ -82,6 +85,11 @@ robocopy "/media/keepi/Новый том/Yandex.Disk/Cursor_Backup_2026-08-20/sk
 | **heygen-avatar** | HeyGen аватар / digital twin | https://github.com/abramovmarketing88-byte/heygen-avatar |
 | **heygen-video** | HeyGen генерация видео | https://github.com/abramovmarketing88-byte/heygen-video |
 | **heygen-translate** | HeyGen перевод / дубляж | https://github.com/abramovmarketing88-byte/heygen-translate |
+| **sivi-skills** (пачка) | Sivi AI: дизайн постов/баннеров/ads, copy, media | https://github.com/abramovmarketing88-byte/sivi-skills |
+| → setup-sivi | API-ключ Sivi / `.env` | https://github.com/abramovmarketing88-byte/sivi-skills/tree/main/setup-sivi |
+| → generate-design | Генерация дизайна через Sivi LDM | https://github.com/abramovmarketing88-byte/sivi-skills/tree/main/generate-design |
+| → write-copy | Только копирайт (без дизайна) | https://github.com/abramovmarketing88-byte/sivi-skills/tree/main/write-copy |
+| → handle-media / enhance-media | Резолв/апскейл/удаление фона медиа | https://github.com/abramovmarketing88-byte/sivi-skills/tree/main |
 
 Монорепо пачки (частичный дубль): https://github.com/abramovmarketing88-byte/cursor-skills
 
@@ -126,3 +134,4 @@ MCP HeyGen: remote `https://mcp.heygen.com/mcp/v1/`
 12. «Аудит / докрутить готовый лендинг» → `landing-audit`
 13. «Аудит навыка / проверить скилл / skill-auditor» → `skill-auditor` (не путать с `landing-audit`)
 14. «Создать скилл / написать SKILL.md» → `create-skill-author`
+15. «Sivi / сави аи / дизайн поста / баннер / Instagram ad / сгенерировать креатив» → `sivi-skills` (`setup-sivi` один раз, потом `generate-design`) · upstream: https://github.com/sivi/skills
