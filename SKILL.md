@@ -28,6 +28,7 @@ gh skill install abramovmarketing88-byte/avito-listing-audit --agent cursor --sc
 # скопировать skills/avito-cabinet-orchestrator → ~/.cursor/skills/
 # или: git clone abramovmarketing88-byte/orchestrator и взять папку skills/avito-cabinet-orchestrator
 gh skill install abramovmarketing88-byte/ai-seller-master --agent cursor --scope user
+gh skill install abramovmarketing88-byte/suvvy-master --agent cursor --scope user
 gh skill install abramovmarketing88-byte/tidy-folder --agent cursor --scope user
 gh skill install abramovmarketing88-byte/yadisk-mcp --agent cursor --scope user
 gh skill install abramovmarketing88-byte/skill-auditor --agent cursor --scope user
@@ -69,7 +70,8 @@ robocopy "/media/keepi/Новый том/Yandex.Disk/Cursor_Backup_2026-08-20/sk
 | **avito-budget-review** | Разбор бюджета Авито+CRM → HTML/canvas | https://github.com/abramovmarketing88-byte/avito-budget-review |
 | **avito-listing-audit** | Аудит карточки объявления Авито | https://github.com/abramovmarketing88-byte/avito-listing-audit |
 | **avito-cabinet-orchestrator** | Полный разбор кабинета: API + бюджет + top/anti карточки | https://github.com/abramovmarketing88-byte/orchestrator/tree/main/skills/avito-cabinet-orchestrator |
-| **ai-seller-master** | AI-продавец Suvvy/Avito | https://github.com/abramovmarketing88-byte/ai-seller-master |
+| **suvvy-master** | Всё о платформе Suvvy: кабинет, инструкции, БЗ, каналы, оповещения, модели, действия, отладка, цена | https://github.com/abramovmarketing88-byte/suvvy-master |
+| **ai-seller-master** | AI-продавец Suvvy/Avito (логика продающего диалога) | https://github.com/abramovmarketing88-byte/ai-seller-master |
 | **tidy-folder** | Уборка папки без удаления | https://github.com/abramovmarketing88-byte/tidy-folder |
 | **yadisk-mcp** | Яндекс Диск через MCP / cloud-api | https://github.com/abramovmarketing88-byte/yadisk-mcp |
 | **landing-audit** | Аудит лендинга | https://github.com/abramovmarketing88-byte/landing-audit |
@@ -121,7 +123,9 @@ MCP HeyGen: remote `https://mcp.heygen.com/mcp/v1/`
 4a. «Разбор бюджета / куда ушёл бюджет / Авито+CRM» → `avito-budget-review`
 4b. «Аудит карточки объявления» → `avito-listing-audit`
 4c. «Разбор кабинета по API / top anti-top» → `avito-cabinet-orchestrator` (см. [avito-cabinet.md](./avito-cabinet.md)); сабскиллы: `avito-api` + `avito-budget-review` + `avito-listing-audit`
-5. «Бот-продавец / Suvvy» → `ai-seller-master`
+5. «Suvvy / Савви / сави-бот: настроить, почему молчит, оповещения, модель, канал Авито» → `suvvy-master` (хаб платформы)
+5a. «Бот-продавец: квалификация, CRM, анти-галлюцинации по нише» → `ai-seller-master` (+ `suvvy-master` для деплоя)
+5b. «Бот только уведомляет в Telegram, в Авито не отвечает» → `suvvy-master` режим D + `suvvy-notification-bot`
 6. «Прибери папку» → `tidy-folder`
 6a. «Яндекс Диск / yadisk / загрузить на Диск» → `yadisk-mcp`
 7. «Видео / аватар HeyGen» → heygen-* + MCP heygen
@@ -134,4 +138,5 @@ MCP HeyGen: remote `https://mcp.heygen.com/mcp/v1/`
 12. «Аудит / докрутить готовый лендинг» → `landing-audit`
 13. «Аудит навыка / проверить скилл / skill-auditor» → `skill-auditor` (не путать с `landing-audit`)
 14. «Создать скилл / написать SKILL.md» → `create-skill-author`
+Различать: **Suvvy / Савви** (app.suvvy.ai, чат-боты, Авито) → `suvvy-master`; **Sivi** (дизайн-креативы) → `sivi-skills`. «Сави» без контекста: бот/агент/Авито/инструкция → Suvvy; баннер/пост/креатив → Sivi.
 15. «Sivi / сави аи / дизайн поста / баннер / Instagram ad / сгенерировать креатив» → `sivi-skills` (`setup-sivi` один раз, потом `generate-design`) · upstream: https://github.com/sivi/skills
