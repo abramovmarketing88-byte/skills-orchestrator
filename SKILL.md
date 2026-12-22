@@ -31,8 +31,8 @@ gh skill install abramovmarketing88-byte/ai-seller-master --agent cursor --scope
 gh skill install abramovmarketing88-byte/suvvy-master --agent cursor --scope user
 gh skill install abramovmarketing88-byte/tidy-folder --agent cursor --scope user
 gh skill install abramovmarketing88-byte/yadisk-mcp --agent cursor --scope user
-gh skill install abramovmarketing88-byte/skill-auditor --agent cursor --scope user
 gh skill install abramovmarketing88-byte/create-skill-author --agent cursor --scope user
+gh skill install abramovmarketing88-byte/client-company-strategy --agent cursor --scope user
 gh skill install abramovmarketing88-byte/youtube-publish --agent cursor --scope user
 gh skill install abramovmarketing88-byte/viral-reels --agent cursor --scope user
 gh skill install abramovmarketing88-byte/landing-audit --agent cursor --scope user
@@ -80,8 +80,8 @@ robocopy "/media/keepi/Новый том/Yandex.Disk/Cursor_Backup_2026-08-20/sk
 | **selling-landing** | Продающий лендинг | https://github.com/abramovmarketing88-byte/selling-landing |
 | **skills-orchestrator** | Эта карта | https://github.com/abramovmarketing88-byte/skills-orchestrator |
 | **linear-orchestrator** | Строго линейный пайплайн 4 агентов (без откатов) | https://github.com/abramovmarketing88-byte/linear-orchestrator |
-| **skill-auditor** | Аудит / план / fix / verify чужих Cursor-скиллов | https://github.com/abramovmarketing88-byte/skill-auditor |
-| **create-skill-author** | Создать новый Agent Skill (SKILL.md) | https://github.com/abramovmarketing88-byte/create-skill-author |
+| **client-company-strategy** | Годовая стратегия развития компании: модель, экономика, финансы, мощность, воронка до договора. Александру — HTML, клиенту — PDF, файл на Яндекс Диск | https://github.com/abramovmarketing88-byte/client-company-strategy |
+| **create-skill-author** | Создать, проверить и починить Agent Skill; в конце выложить все персональные скиллы на GitHub | https://github.com/abramovmarketing88-byte/create-skill-author |
 | **youtube-publish** | Пакет публикации YouTube + RuTube (описание, Studio) | https://github.com/abramovmarketing88-byte/youtube-publish |
 | **viral-reels** | Сценарии виральных Reels / Shorts / TikTok (режиссёрская таблица) | https://github.com/abramovmarketing88-byte/viral-reels |
 | **heygen-avatar** | HeyGen аватар / digital twin | https://github.com/abramovmarketing88-byte/heygen-avatar |
@@ -136,7 +136,8 @@ MCP HeyGen: remote `https://mcp.heygen.com/mcp/v1/`
 10. «Лендинг JSON-пайплайн / системный оркестратор / quality-gate / gpts-landing-orchestrator» → `landing-pipeline` (потом `selling-landing` на вёрстку)
 11. «Лендинг / one-pager / LP / тексты блоков / HTML» → `selling-landing`
 12. «Аудит / докрутить готовый лендинг» → `landing-audit`
-13. «Аудит навыка / проверить скилл / skill-auditor» → `skill-auditor` (не путать с `landing-audit`)
+13. «Аудит навыка / проверить скилл / skill-auditor» → `create-skill-author` (не путать с `landing-audit`)
 14. «Создать скилл / написать SKILL.md» → `create-skill-author`
+14a. «Стратегия компании / стратегия на год / стратегия 2027 / докрутить стратегию / бизнес-стратегия клиента» → `client-company-strategy`. Только ЦА, конкуренты, продукт или маркетинговый HTML-пакет → соответствующие analysis-скиллы / `client-market-plan`
 Различать: **Suvvy / Савви** (app.suvvy.ai, чат-боты, Авито) → `suvvy-master`; **Sivi** (дизайн-креативы) → `sivi-skills`. «Сави» без контекста: бот/агент/Авито/инструкция → Suvvy; баннер/пост/креатив → Sivi.
 15. «Sivi / сави аи / дизайн поста / баннер / Instagram ad / сгенерировать креатив» → `sivi-skills` (`setup-sivi` один раз, потом `generate-design`) · upstream: https://github.com/sivi/skills
